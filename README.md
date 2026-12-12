@@ -45,7 +45,7 @@
 
 ## Գործարկում Google Colab-ում
 
-1. Ներբեռնել այս նախագծի [Olympic_Swimming_EDA.ipynb](./Olympic_Swimming_EDA.ipynb) ֆայլը։
+1. Ներբեռնել այս նախագծի [Olympic_Swimming_EDA.ipynb](Olympic_Swimming_EDA.ipynb) ֆայլը։
 2. Բացել [Google Colab](https://colab.research.google.com/), ընտրել **File → Upload notebook** և բացել ներբեռնած ֆայլը։
 3. Ընտրել **Runtime → Run all**։ Տվյալների բեռնման քայլից հետո առաջին ամփոփումը պետք է ցույց տա **23 195 մասնակցություն** և **8 765 լողորդ**։ Հաջորդ բջիջներում կերևան հաշվարկները, աղյուսակները և գրաֆիկները։
 
